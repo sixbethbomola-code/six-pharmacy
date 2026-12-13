@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pharmacy Store - Home</title>
+    <link rel="stylesheet" href="DIT0116.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Pharmacy Store</h1>
+    <p>Your Health, Our Priority</p>
+</header>
+
+<nav>
+    <a href="DIT0116.html">Home</a>
+    <a href="services.html">Service</a>
+    <a href="About_Us.html">About Us</a>
+    <a href="Contact_Us.html">Contact</a>
+</nav>
+
+<section class="hero">
+    <div class="slideshow-container">
+        <img class="mySlides" src="Doctors1.jpg" alt="Medicine 1">
+        <img class="mySlides" src="Doctors2.jpg" alt="Medicine 2">
+        <img class="mySlides" src="Doctors3.jpg" alt="Medicine 3">
+    </div>
+    <div class="hero-text">
+        <h2>Welcome to Our Pharmacy Store</h2>
+        <p>We provide quality medicines, health products, and professional pharmaceutical services.</p>
+        <a href="services.html" class="btn">View Services</a>
+    </div>
+</section>
+
+<section class="services">
+    <div class="box">
+        <h3>Quality Medicines</h3>
+        <p>We supply genuine and approved medicines for all your health needs.</p>
+    </div>
+
+    <div class="box">
+        <h3>Professional Advice</h3>
+        <p>Our qualified pharmacists are ready to guide you properly.</p>
+    </div>
+
+    <div class="box">
+        <h3>Fast Service</h3>
+        <p>Quick and reliable service to ensure customer satisfaction.</p>
+    </div>
+</section>
+
+<footer>
+    <p>Contact: +255 620 198 086 | Email: info@pharmacystore.com</p>
+    <p>Location: Morogoro, Tanzania</p>
+    <p>&copy; 2026 Pharmacy Store. All Rights Reserved.</p>
+</footer>
+
+<script>
+let slideIndex = 0;
+showSlides();
+
+function showSlides() {
+    let slides = document.getElementsByClassName("mySlides");
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none"; 
+    }
+    slideIndex++;
+    if (slideIndex > slides.length) {slideIndex = 1} 
+    slides[slideIndex-1].style.display = "block"; 
+    setTimeout(showSlides, 3000); // Change image every 3 seconds
+}
+</script>
+
+</body>
+</html>
